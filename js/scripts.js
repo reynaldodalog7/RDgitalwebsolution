@@ -125,7 +125,8 @@
       .filter(Boolean);
     // Keep the contact section in scroll tracking when the CTA is a phone link.
     const contactSection = document.getElementById("interests");
-    if (contactSection && !sections.includes(contactSection)) sections.push(contactSection);
+    if (contactSection && !sections.includes(contactSection))
+      sections.push(contactSection);
 
     if (sections.length) {
       const updateFromHash = () => {
