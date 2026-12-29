@@ -2,641 +2,1158 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+      name="description"
+      content="Thoughtful WordPress, WooCommerce, and Shopify websites by Reynaldo R. Dalog. Explore RDigital's portfolio and let's build your next website."
     />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <title>RDgital Web Solution | Reynaldo R. Dalog</title>
-    <link rel="icon" type="image/x-icon" href="assets/img/favicon.png" />
-    <!-- Font Awesome icons (free version)-->
-    <script
-      src="https://use.fontawesome.com/releases/v6.3.0/js/all.js"
-      crossorigin="anonymous"
-    ></script>
-    <!-- Google fonts-->
+    <meta name="author" content="Reynaldo R. Dalog" />
+    <meta name="theme-color" content="#0cba58" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="RDigital | Websites built for your next chapter"
+    />
+    <meta
+      property="og:description"
+      content="WordPress, WooCommerce, and Shopify development with a thoughtful approach to design, usability, and your business."
+    />
+    <title>RDigital | Reynaldo Dalog — Web Developer</title>
+    <link rel="icon" type="image/svg+xml" href="assets/img/brand-icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
-      type="text/css"
     />
-    <link
-      href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <!-- Core theme CSS (includes Bootstrap)-->
     <link href="css/styles.css" rel="stylesheet" />
-    <!-- tooltips -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <script src="js/scripts.js" defer></script>
   </head>
   <body id="page-top">
-    <!-- Navigation-->
-    <nav
-      class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top"
-      id="sideNav"
+    <svg
+      class="svg-definitions"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
     >
-      <a class="navbar-brand js-scroll-trigger" href="#page-top">
-        <span class="d-block d-lg-none">Reynaldo Dalog</span>
-        <span class="d-none d-lg-block"
-          ><img
-            class="img-fluid img-profile rounded-circle mx-auto mb-2"
-            src="assets/img/reynaldo.jpg"
-            alt="..."
-        /></span>
-      </a>
-      <button
-        class="navbar-toggler"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarResponsive"
-        aria-controls="navbarResponsive"
-        aria-expanded="false"
-        aria-label="Toggle navigation"
-      >
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#about"
-              ><i class="fa-solid fa-user"></i> About</a
-            >
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#experience"
-              ><i class="fa-solid fa-briefcase"></i> Experience</a
-            >
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#clients"
-              ><i class="fa-regular fa-face-smile"></i> Happy Clients</a
-            >
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#skills"
-              ><i class="fa-solid fa-award"></i> Skills</a
-            >
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#interests"
-              ><i class="fa-solid fa-calendar-days"></i> Book A Call</a
-            >
-          </li>
-        </ul>
+      <defs>
+        <symbol id="icon-arrow" viewBox="0 0 24 24">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </symbol>
+        <symbol id="icon-external" viewBox="0 0 24 24">
+          <path d="M6 18 18 6M6 6h12v12" />
+        </symbol>
+        <symbol id="icon-code" viewBox="0 0 24 24">
+          <path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18" />
+        </symbol>
+        <symbol id="icon-bag" viewBox="0 0 24 24">
+          <path d="M5 7h14l2 14H3L5 7Zm3 1V6a4 4 0 0 1 8 0v2" />
+        </symbol>
+        <symbol id="icon-layout" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="2" />
+          <path d="M3 9h18M9 9v12" />
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24">
+          <path d="m5 12 4 4L19 6" />
+        </symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="m3 6 9 7 9-7" />
+        </symbol>
+        <symbol id="icon-phone" viewBox="0 0 24 24">
+          <path
+            d="m7 3 3 5-2 2c1.5 3 3 4.5 6 6l2-2 5 3-1 4C10 22 2 14 3 4l4-1Z"
+          />
+        </symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24">
+          <rect x="3" y="5" width="18" height="16" rx="2" />
+          <path d="M7 3v4m10-4v4M3 11h18m-12 5h6" />
+        </symbol>
+        <symbol id="icon-spark" viewBox="0 0 24 24">
+          <path
+            d="m12 2 2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7L12 2Z"
+          />
+        </symbol>
+      </defs>
+    </svg>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#page-top" aria-label="RDigital home"
+          ><span class="brand-symbol" aria-hidden="true"
+            ><img
+              src="assets/img/rdigital-logo.png"
+              width="350"
+              height="118"
+              alt="" /></span
+          ><span class="brand-wordmark"
+            ><span>R</span>Digital<span>.</span></span
+          ></a
+        >
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-controls="primary-navigation"
+          aria-expanded="false"
+          aria-label="Open navigation"
+        >
+          <span></span><span></span>
+        </button>
+        <nav
+          class="primary-navigation"
+          id="primary-navigation"
+          aria-label="Main navigation"
+        >
+          <a class="nav-link" href="#about" aria-current="location">About</a
+          ><a class="nav-link" href="#experience">Selected work</a
+          ><a class="nav-link" href="#skills">Expertise</a
+          ><a class="nav-link" href="#clients">Testimonials</a>
+          <a
+            class="button button-small button-dark nav-contact"
+            href="tel:+639213903864"
+            aria-label="Let's talk ? call +63 921 390 3864"
+            >Let's talk
+            <svg class="icon" aria-hidden="true">
+              <use href="#icon-external" /></svg
+          ></a>
+        </nav>
       </div>
-    </nav>
-    <!-- Page Content-->
-    <div class="container-fluid p-0">
-      <!-- About-->
-      <section class="resume-section" id="about">
-        <div class="resume-section-content">
-          <h1 class="mb-0">
-            Reynaldo R.
-            <span class="text-primary">Dalog</span>
-          </h1>
-          <h3>
-            <span class="text-primary"> E-Commerce Website Developer</span>
-          </h3>
-
-          <p class="lead mb-5">
-            I am Skilled in e-commerce website development, specializing in
-            WordPress and Shopify platforms. Passionate about creating engaging
-            online experiences that optimize sales, enhance user journeys, and
-            amplify brand presence in the digital marketplace.
-          </p>
-          <a
-            style="margin-bottom: 50px"
-            href="https://calendly.com/reynaldodalog/30min"
-            class="btn btn-primary"
-            ><i class="fa-solid fa-calendar-days"></i> let's connect start
-            here</a
-          >
-
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <img
-                src="../RDgitalwebsolution/assets/img/wordpress-logo.png"
-                alt="WordPress"
-                height="80"
-              />
-            </li>
-            <li class="list-inline-item">
-              <img
-                src="../RDgitalwebsolution/assets/img/woocommerce Logo.png"
-                alt="Woocommerce"
-                height="70"
-              />
-            </li>
-            <li class="list-inline-item">
-              <img
-                src="../RDgitalwebsolution/assets/img/Shopify_logo_2018.svg.png"
-                alt="Shopify"
-                height="70"
-              />
-            </li>
-          </ul>
-
-          <!-- <div class="social-icons">
-                        <a class="social-icon" href="#!"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="social-icon" href="#!"><i class="fab fa-github"></i></a>
-                        <a class="social-icon" href="#!"><i class="fab fa-twitter"></i></a>
-                        <a class="social-icon" href="#!"><i class="fab fa-facebook-f"></i></a>
-                    </div> -->
-        </div>
-      </section>
-      <hr class="m-0" />
-      <!-- Experience-->
-      <section class="resume-section" id="experience">
-        <div class="resume-section-content">
-          <h2 class="mb-5">Brands I worked with</h2>
-          <p>
-            Throughout my career as a WordPress and Shopify developer, I've had
-            the privilege of collaborating with an array of esteemed brands.
-            From boutique startups to established enterprises, I've lent my
-            expertise to create tailored, high-functioning online platforms that
-            embody each brand's vision, delivering exceptional user experiences
-            and driving growth in the digital sphere.
-          </p>
-          <a
-            href="https://calendly.com/reynaldodalog/30min"
-            class="btn btn-primary"
-            ><i class="fa-solid fa-phone"></i> Book a Call Now
-          </a>
-
-          <!-- Worked with this brand -->
-          <div class="experience">
-            <div class="card" style="width: 20rem">
-              <img
-                style="max-width: 50%"
-                src="../RDgitalwebsolution/assets/img/AKS-logo.png"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body">
-                <h5 class="card-title">Australia Kava Shop</h5>
-                <p class="card-text">
-                  A WordPress Kava store provides a user-friendly hub for
-                  exploring diverse Kava products. It integrates secure payment
-                  gateways and informative content, offering a seamless shopping
-                  experience with mobile responsiveness.
-                </p>
-                <a
-                  href="https://www.australiakavashop.com.au/"
-                  target="_blank"
-                  class="btn btn-primary"
-                  ><i class="fa-solid fa-globe"></i> Visit me</a
-                >
-              </div>
-            </div>
-
-            <div class="card" style="width: 20rem">
-              <img
-                style="max-width: 50%"
-                src="../RDgitalwebsolution/assets/img/Fiji-Harmony.webp"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body">
-                <h5 class="card-title">Fiji Harmony</h5>
-                <p class="card-text">
-                  A fast, user-friendly website built with the Shoptimizer
-                  theme, showcasing Fiji’s culture, eco-tourism, and community
-                  projects. Features include WooCommerce for local products, a
-                  blog, and multilingual support for global reach. Optimized for
-                  speed, SEO, and mobile usability.
-                </p>
-                <a
-                  href="https://fijiharmony.com.au/"
-                  target="_blank"
-                  class="btn btn-primary"
-                  ><i class="fa-solid fa-globe"></i> Visit me</a
-                >
-              </div>
-            </div>
-
-            <div class="card" style="width: 20rem">
-              <img
-                style="max-width: 50%"
-                src="../RDgitalwebsolution/assets/img/Waka-premium.webp"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body">
-                <h5 class="card-title">Waka Premium</h5>
-                <p class="card-text">
-                  A sleek, high-performance website built with the Shoptimizer
-                  theme, designed for Waka Premium’s luxury offerings. Features
-                  include an elegant design, WooCommerce integration for
-                  seamless shopping, and multilingual support. Optimized for
-                  speed, SEO, and mobile responsiveness to enhance user
-                </p>
-                <a
-                  href="https://wakapremium.com.au/"
-                  target="_blank"
-                  class="btn btn-primary"
-                  ><i class="fa-solid fa-globe"></i> Visit me</a
-                >
-              </div>
-            </div>
-
-            <div class="card" style="width: 20rem">
-              <img
-                style="max-width: 15%"
-                src="../RDgitalwebsolution/assets/img/Instant-Kava.webp"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body">
-                <h5 class="card-title">Instant Kava</h5>
-                <p class="card-text">
-                  A fast and user-friendly eCommerce site built with the
-                  Shoptimizer theme, designed to showcase and sell premium
-                  Instant Kava. Features include WooCommerce integration, secure
-                  checkout, SEO optimization, and mobile-friendly design for a
-                  seamless shopping experience.
-                </p>
-                <a
-                  href="https://instantkava.com.au/"
-                  target="_blank"
-                  class="btn btn-primary"
-                  ><i class="fa-solid fa-globe"></i> Visit me</a
-                >
-              </div>
-            </div>
-
-            <div class="card" style="width: 20rem">
-              <img
-                style="max-width: 50%"
-                src="../RDgitalwebsolution/assets/img/Vanuatu-natural.webp"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body">
-                <h5 class="card-title">Vanuatu Natural</h5>
-                <p class="card-text">
-                  A clean and eco-friendly eCommerce site built with the
-                  Shoptimizer theme, showcasing Vanuatu Natural’s organic
-                  products. Features include WooCommerce integration, secure
-                  checkout, SEO optimization, and a mobile-responsive design for
-                  a seamless user experience.
-                </p>
-                <a
-                  href="https://vanuatunatural.com.au/"
-                  target="_blank"
-                  class="btn btn-primary"
-                  ><i class="fa-solid fa-globe"></i> Visit me</a
-                >
-              </div>
-            </div>
-
-            <div class="card" style="width: 20rem">
-              <img
-                style="max-width: 50%"
-                src="../RDgitalwebsolution/assets/img/Holi Hybrid Beauty.jpg"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body">
-                <h5 class="card-title">
-                  Gelu Digital MArketing / Holi Hybrid Beauty
-                </h5>
-                <p class="card-text">
-                  A Shopify health and beauty store curates wellness and
-                  cosmetic products in an inviting online platform. It
-                  emphasizes user-friendly navigation, showcasing skincare,
-                  makeup, and supplements, prioritizing secure transactions and
-                  mobile-responsive design for seamless shopping.
-                </p>
-                <a
-                  href="https://holibeauty.ph/"
-                  target="_blank"
-                  class="btn btn-primary"
-                  ><i class="fa-solid fa-globe"></i> Visit me</a
-                >
-              </div>
-            </div>
-
-            <div class="card" style="width: 20rem">
-              <img
-                style="max-width: 50%"
-                src="../RDgitalwebsolution/assets/img/aheti-logo1.png"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body">
-                <h5 class="card-title">
-                  Dane Marie Studio/Australia Health Education and Training
-                  Institute
-                </h5>
-                <p class="card-text">
-                  A WordPress LMS for Australian nurses offers specialized
-                  online courses, tailored to their professional development
-                  needs. It focuses on delivering accessible, high-quality
-                  education with interactive modules and certification options.
-                </p>
-                <a
-                  href="https://aheti.com.au"
-                  target="_blank"
-                  class="btn btn-primary"
-                  ><i class="fa-solid fa-globe"></i> Visit me</a
-                >
-              </div>
-            </div>
-
-            <div class="card" style="width: 20rem">
-              <img
-                style="max-width: 50%"
-                src="../RDgitalwebsolution/assets/img/shielazoe-logo.jpg"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body">
-                <h5 class="card-title">Shiela Zoe Ministries</h5>
-                <p class="card-text">
-                  A WordPress church ministry website fosters community
-                  engagement and spiritual connections. It provides event
-                  schedules, sermon archives, and interactive features to
-                  facilitate communication and outreach within the congregation.
-                </p>
-                <a
-                  href="https://sheilazoe.com/"
-                  target="_blank"
-                  class="btn btn-primary"
-                  ><i class="fa-solid fa-globe"></i> Visit me</a
-                >
-              </div>
-            </div>
-
-            <!-- <div class="card" style="width: 20rem">
-              <img
-                style="max-width: 50%"
-                src="../RDgitalwebsolution/assets/img/church-websites.png"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body">
-                <h5 class="card-title">
-                  Olton Marketing & Communication/Church Websites.ca
-                </h5>
-                <p class="card-text">
-                  A simple, fast, and SEO-friendly WordPress website for
-                  ChurchWebsite.ca. Built for reliability and easy navigation,
-                  it features a clean design, service schedules, event updates,
-                  and contact information. Optimized for speed, security, and
-                  mobile responsiveness.
-                </p>
-                <a
-                  href="https://churchwebsites.ca/"
-                  target="_blank"
-                  class="btn btn-primary"
-                  ><i class="fa-solid fa-globe"></i> Visit me</a
-                >
-              </div>
-            </div> -->
-
-            <div class="card" style="width: 20rem">
-              <img
-                style="max-width: 50%"
-                src="../RDgitalwebsolution/assets/img/logo-philtest.png"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body">
-                <h5 class="card-title">1philtestengineeringconsultancy</h5>
-                <p class="card-text">
-                  a professional engineering consultancy website built on
-                  WordPress, designed to showcase the company’s services,
-                  expertise, and completed projects. The website provides a
-                  clean, responsive, and user-friendly platform where clients
-                  can easily learn about the consultancy, explore offered
-                  engineering solutions, and get in touch for project inquiries.
-                  Built with performance, accessibility, and scalability in
-                  mind, the site ensures a strong online presence that supports
-                  business growth and client engagement.
-                </p>
-                <a
-                  href="https://1philtestengineeringconsultancy.com/"
-                  target="_blank"
-                  class="btn btn-primary"
-                  ><i class="fa-solid fa-globe"></i> Visit me</a
-                >
-              </div>
-            </div>
-
-            <div class="card" style="width: 20rem">
-              <img
-                style="max-width: 20%"
-                src="../RDgitalwebsolution/assets/img/logo-1philsafe.webp"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body">
-                <h5 class="card-title">1philsafe</h5>
-                <p class="card-text">
-                  This project involves the development of a professional
-                  WordPress website for 1PhilSafe, a company specializing in
-                  construction safety and occupational health training services.
-                  The website is designed to present training programs, safety
-                  certifications, and consultancy services in a clear and
-                  accessible manner. Built with a responsive and user-friendly
-                  layout, the platform enables companies and individuals to
-                  easily explore training offerings, access important safety
-                  information, and connect with the organization for enrollment
-                  and inquiries.
-                </p>
-                <a
-                  href="https://1philsafe.com/"
-                  target="_blank"
-                  class="btn btn-primary"
-                  ><i class="fa-solid fa-globe"></i> Visit me</a
-                >
-              </div>
-            </div>
-          </div>
-
-          <!-- Worked whith this brand -->
-        </div>
-      </section>
-      <hr class="m-0" />
-      <!-- Testimonials-->
-      <section class="resume-section" id="clients">
-        <div class="resume-section-content">
-          <h2 class="mb-5">What Clients Say About Me</h2>
-          <p>
-            Allow me to introduce a collection of satisfied clients, each
-            delighted by the tailored digital solutions I've created as a
-            WordPress and Shopify developer. Through collaborative efforts,
-            we've crafted engaging, high-performing websites that reflect their
-            unique brand identities and drive meaningful results in the online
-            marketplace.
-          </p>
-          <br />
-          <div class="video-testimonial">
-            <iframe
-              width="520"
-              height="296"
-              src="https://www.youtube.com/embed/BH6Kk4w9Bpc?si=G7aNn-ivuG05Rq1i"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              allowfullscreen
-            ></iframe>
-            <iframe
-              width="520"
-              height="296"
-              src="https://www.youtube.com/embed/1jTswohRAGc?si=cNtuBjfxN8wq16sT&amp;start=1"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              allowfullscreen
-            ></iframe>
-            <iframe
-              width="520"
-              height="296"
-              src="https://www.youtube.com/embed/l7o9vbO4Zoc?si=vwMCdyRElqyEKzTn"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-          </div>
-        </div>
-      </section>
-      <hr class="m-0" />
-      <!-- Skills-->
-      <section class="resume-section" id="skills">
-        <div class="resume-section-content">
-          <h2 class="mb-5">Skills</h2>
-          <p>
-            I bring a robust skill set to the table as a WordPress and Shopify
-            developer. With expertise in crafting intuitive, visually appealing
-            websites and optimizing e-commerce platforms, I specialize in
-            delivering seamless user experiences, custom functionalities, and
-            scalable solutions that drive business growth and elevate online
-            presence.
-          </p>
-          <br />
-          <div class="subheading mb-3">
-            <ul class="fa-ul mb-0">
-              <li>
-                <span class="fa-li"><i class="fas fa-check"></i></span>WordPress
-              </li>
-              <li>
-                <span class="fa-li"><i class="fas fa-check"></i></span
-                >woocommerce
-              </li>
-              <li>
-                <span class="fa-li"><i class="fas fa-check"></i></span>Shopify
-              </li>
-              <li>
-                <span class="fa-li"><i class="fas fa-check"></i></span
-                >HTML5+CSS3
-              </li>
-              <li>
-                <span class="fa-li"><i class="fas fa-check"></i></span>Bootstrap
-              </li>
-              <li>
-                <span class="fa-li"><i class="fas fa-check"></i></span>Elementor
-              </li>
-              <li>
-                <span class="fa-li"><i class="fas fa-check"></i></span>Photoshop
-              </li>
-            </ul>
-          </div>
-          <ul class="list-inline dev-icons">
-            <i class="fa-brands fa-wordpress"></i>
-            <i class="fa-brands fa-shopify"></i>
-            <li class="list-inline-item"><i class="fab fa-html5"></i></li>
-            <li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
-            <li class="list-inline-item">
-              <i class="fa-brands fa-bootstrap"></i>
-            </li>
-            <li class="list-inline-item">
-              <i class="fa-brands fa-elementor"></i>
-            </li>
-          </ul>
-        </div>
-      </section>
-      <hr class="m-0" />
-      <!-- Interests-->
-      <section class="resume-section" id="interests">
-        <div class="resume-section-content">
-          <h2 class="mb-5">
-            Schedule a conversation today to unlock possibilities and explore
-            your goals together.
-          </h2>
-          <p>
-            I'm thrilled to connect with you. Whether it's about projects,
-            ideas, or simply sharing thoughts, I'm here and eager to dive into
-            engaging conversations.
-          </p>
-          <ul class="list-inline dev-icons">
-            <li class="list-inline-item">
-              <a href="mailto:va.reynaldodalog@gmail.com">
-                <i class="fa-solid fa-envelope" width="30" height="30"></i
-              ></a>
-            </li>
-            <li class="list-inline-item">
-              <a href="https://www.facebook.com/reynaldodalog" target="_blank">
-                <i class="fa-brands fa-facebook" width="30" height="30"></i
-              ></a>
-            </li>
-            <li class="list-inline-item">
-              <a href="https://wa.me/639213903864" target="_blank">
-                <i class="fa-brands fa-whatsapp" width="30" height="30"></i
-              ></a>
-            </li>
-            <li class="list-inline-item">
-              <a
-                href="https://www.linkedin.com/in/reynaldodalog/"
-                target="_blank"
+    </header>
+    <main id="main-content">
+      <section
+        class="hero section-anchor"
+        id="about"
+        aria-labelledby="hero-title"
+      >
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="status-dot"></span> YOUR NEXT CHAPTER STARTS WITH A
+              GREAT WEBSITE
+            </p>
+            <h1 id="hero-title">
+              Thoughtful websites.<br /><span
+                >Meaningful<br class="desktop-break" />
+                growth.</span
               >
-                <i class="fa-brands fa-linkedin" width="30" height="30"></i
+            </h1>
+            <p class="hero-intro">
+              Hi, I'm <strong>Reynaldo Dalog.</strong> I build WordPress and
+              Shopify websites that bring your brand to life and make doing
+              business online feel effortless.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-green" href="#experience"
+                >Explore my work
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-external" /></svg></a
+              ><a
+                class="text-link"
+                href="https://calendly.com/reynaldodalog/30min"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Let's build something
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-arrow" /></svg
               ></a>
-            </li>
-          </ul>
-          <a
-            href="https://calendly.com/reynaldodalog/30min"
-            class="btn btn-primary"
-            ><i class="fa-regular fa-calendar-days"></i> schedule your call
-            now</a
-          >
+            </div>
+            <div class="hero-specialties">
+              <span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#icon-check" />
+                </svg>
+                Thoughtful design</span
+              ><span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#icon-check" />
+                </svg>
+                Seamless experiences</span
+              >
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="portrait-card">
+              <div class="portrait-card-top">
+                <span class="mini-label">THE PERSON BEHIND THE PIXELS</span
+                ><svg class="icon portrait-spark" aria-hidden="true">
+                  <use href="#icon-spark" />
+                </svg>
+              </div>
+              <div class="portrait-image-wrap">
+                <img
+                  class="portrait-image"
+                  src="assets/img/reynaldo.jpg"
+                  width="379"
+                  height="380"
+                  alt="Reynaldo Dalog, WordPress and Shopify developer"
+                  fetchpriority="high"
+                />
+              </div>
+              <div class="portrait-caption">
+                <div>
+                  <strong>Hey, I'm Rey<span> ✳</span></strong>
+                  <p>Your partner in building better online.</p>
+                </div>
+                <span class="portrait-arrow" aria-hidden="true">↗</span>
+              </div>
+            </div>
+            <div class="floating-label floating-label-code">
+              <span class="floating-icon"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#icon-code" /></svg
+              ></span>
+              <div>
+                Built with purpose<span>Designed around your business</span>
+              </div>
+            </div>
+            <div class="floating-label floating-label-wordpress">
+              <img
+                src="assets/img/wordpress-mark.svg"
+                alt=""
+                width="50"
+                height="50"
+              />
+              <div>
+                <strong>WordPress</strong
+                ><span>Built around your business</span>
+              </div>
+            </div>
+            <div class="floating-label floating-label-shopify">
+              <img
+                src="assets/img/Shopify_logo_2018.svg.png"
+                alt="Shopify"
+                width="667"
+                height="195"
+              />
+            </div>
+            <div class="visual-note">
+              <span aria-hidden="true">↳</span> A little creativity. A lot of
+              care.
+            </div>
+          </div>
+        </div>
+        <div class="container platform-strip">
+          <p>GOOD IDEAS.<br /><strong>GREAT PLATFORMS.</strong></p>
+          <div class="platform-logos">
+            <img
+              class="platform-wordpress"
+              src="assets/img/wordpress-logo.png"
+              alt="WordPress"
+            /><img
+              class="platform-woocommerce"
+              src="assets/img/woocommerce%20Logo.png"
+              alt="WooCommerce"
+            /><img
+              class="platform-shopify"
+              src="assets/img/Shopify_logo_2018.svg.png"
+              alt="Shopify"
+            />
+            <span class="platform-technology platform-php"
+              ><img
+                src="assets/img/php-logo.svg"
+                alt="PHP"
+                width="66"
+                height="42"
+            /></span>
+            <span class="platform-technology platform-mysql"
+              ><img
+                src="assets/img/mysql-logo.svg"
+                alt=""
+                width="43"
+                height="43"
+              /><span>MySQL</span></span
+            >
+          </div>
+          <a class="platform-link" href="#skills"
+            >The tools behind the work
+            <svg class="icon" aria-hidden="true"><use href="#icon-arrow" /></svg
+          ></a>
         </div>
       </section>
-      <hr class="m-0" />
-      <!-- Awards-->
-    </div>
-    <!-- Bootstrap core JS-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Core theme JS-->
-    <script src="js/scripts.js"></script>
+      <section
+        class="work-section section-anchor"
+        id="experience"
+        aria-labelledby="work-title"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">
+                <span class="section-index">01 /</span> SELECTED WORK
+              </p>
+              <h2 id="work-title">
+                Different brands.<br /><span class="muted-heading"
+                  >The same attention to detail.</span
+                >
+              </h2>
+            </div>
+            <p class="section-description">
+              Explore client websites and live demos for hospitality,
+              healthcare, and wellness. Every build starts with the people who
+              will use it.
+            </p>
+          </div>
+          <div class="work-toolbar">
+            <div
+              class="project-filters"
+              role="group"
+              aria-label="Filter projects"
+            >
+              <button
+                type="button"
+                class="filter-button"
+                data-project-filter="all"
+                aria-pressed="true"
+              >
+                All projects <span id="all-project-count">14</span></button
+              ><button
+                type="button"
+                class="filter-button"
+                data-project-filter="demos"
+                aria-pressed="false"
+              >
+                Live demos <span>4</span></button
+              ><button
+                type="button"
+                class="filter-button"
+                data-project-filter="ecommerce"
+                aria-pressed="false"
+              >
+                E-commerce</button
+              ><button
+                type="button"
+                class="filter-button"
+                data-project-filter="business"
+                aria-pressed="false"
+              >
+                Business &amp; community
+              </button>
+            </div>
+            <p
+              class="project-count"
+              id="project-count"
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+            >
+              14 projects
+            </p>
+          </div>
+          <div class="project-grid">
+            <article
+              class="project-card demo-project-card"
+              data-category="demos"
+            >
+              <a
+                class="project-art art-demo art-demo-hotel"
+                href="https://demo-hotel.rdgitalmarketing.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Explore RDigital Hotel live demo (opens in a new tab)"
+              >
+                <span class="project-art-label">HOSPITALITY / LIVE DEMO</span
+                ><img
+                  class="demo-preview"
+                  src="assets/img/demo-hotel-hero.webp"
+                  alt="Hotel exterior featured in the RDigital Hotel demo"
+                  loading="lazy"
+                /><span class="demo-site-title">RDigital Hotel</span>
+                <span class="art-bottom"
+                  >A welcoming stay starts here.<span aria-hidden="true"
+                    >?</span
+                  ></span
+                >
+              </a>
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>RDigital Hotel</h3>
+                  <span class="project-number">01</span>
+                </div>
+                <p>
+                  A hotel website demo showcasing rooms, amenities, and direct
+                  contact for guests planning their next stay.
+                </p>
+                <div class="project-tags">
+                  <span>Live demo</span><span>Hotel website</span
+                  ><span>Hospitality</span>
+                </div>
+              </div>
+            </article>
+            <article
+              class="project-card demo-project-card"
+              data-category="demos"
+            >
+              <a
+                class="project-art art-demo art-demo-clinic"
+                href="https://demo-clinic.rdgitalmarketing.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Explore RDigital Clinic live demo (opens in a new tab)"
+              >
+                <span class="project-art-label">HEALTHCARE / LIVE DEMO</span
+                ><img
+                  class="demo-preview"
+                  src="assets/img/demo-clinic-hero.png"
+                  alt="Consultation scene featured in the RDigital Clinic demo"
+                  loading="lazy"
+                /><span class="demo-site-title">RDigital Clinic</span>
+                <span class="art-bottom"
+                  >A simpler path to patient care.<span aria-hidden="true"
+                    >?</span
+                  ></span
+                >
+              </a>
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>RDigital Clinic</h3>
+                  <span class="project-number">02</span>
+                </div>
+                <p>
+                  A clinic website and portal demo with appointment requests,
+                  patient access, and a dedicated clinic workspace.
+                </p>
+                <div class="project-tags">
+                  <span>Live demo</span><span>PHP</span
+                  ><span>Patient portal</span>
+                </div>
+              </div>
+            </article>
+            <article
+              class="project-card demo-project-card"
+              data-category="demos"
+            >
+              <a
+                class="project-art art-demo art-demo-hospital"
+                href="https://demo-hospital.rdgitalmarketing.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Explore RDigital Hospital live demo (opens in a new tab)"
+              >
+                <span class="project-art-label">HEALTHCARE / LIVE DEMO</span
+                ><img
+                  class="demo-preview"
+                  src="assets/img/demo-hospital-hero.png"
+                  alt="Hospital information and queue interface from the RDigital Hospital demo"
+                  loading="lazy"
+                /><span class="demo-site-title">RDigital Hospital</span>
+                <span class="art-bottom"
+                  >Care and information, connected.<span aria-hidden="true"
+                    >?</span
+                  ></span
+                >
+              </a>
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>RDigital Hospital</h3>
+                  <span class="project-number">03</span>
+                </div>
+                <p>
+                  A hospital website demo with department information, a
+                  searchable doctor directory, and clear contact details.
+                </p>
+                <div class="project-tags">
+                  <span>Live demo</span><span>PHP</span
+                  ><span>Hospital website</span>
+                </div>
+              </div>
+            </article>
+            <article
+              class="project-card demo-project-card"
+              data-category="demos"
+            >
+              <a
+                class="project-art art-demo art-demo-spa"
+                href="https://demo-spa.rdgitalmarketing.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Explore RDigital Spa live demo (opens in a new tab)"
+              >
+                <span class="project-art-label">WELLNESS / LIVE DEMO</span
+                ><img
+                  class="demo-preview"
+                  src="assets/img/demo-spa-hero.png"
+                  alt="Wellness treatment featured in the RDigital Spa demo"
+                  loading="lazy"
+                /><span class="demo-site-title">RDigital Spa</span>
+                <span class="art-bottom"
+                  >A calmer way to discover wellness.<span aria-hidden="true"
+                    >?</span
+                  ></span
+                >
+              </a>
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>RDigital Spa</h3>
+                  <span class="project-number">04</span>
+                </div>
+                <p>
+                  A spa website demo presenting treatments, online booking, and
+                  an appointment management workspace.
+                </p>
+                <div class="project-tags">
+                  <span>Live demo</span><span>PHP</span
+                  ><span>Booking experience</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-category="ecommerce">
+              <a
+                class="project-art art-aks"
+                href="https://www.australiakavashop.com.au/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Australia Kava Shop (opens in a new tab)"
+                ><span class="project-art-label">E-COMMERCE / WORDPRESS</span
+                ><img
+                  src="assets/img/AKS-logo.png"
+                  alt="Australia Kava Shop logo"
+                  loading="lazy"
+                /><span class="art-bottom"
+                  >A better way to shop, naturally.<span aria-hidden="true"
+                    >↗</span
+                  ></span
+                ></a
+              >
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>Australia Kava Shop</h3>
+                  <span class="project-number">05</span>
+                </div>
+                <p>
+                  A welcoming online store with easy product discovery and a
+                  seamless, mobile-friendly shopping experience.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>WooCommerce</span
+                  ><span>E-commerce</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-category="ecommerce">
+              <a
+                class="project-art art-holi"
+                href="https://holibeauty.ph/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Holi Hybrid Beauty (opens in a new tab)"
+                ><span class="project-art-label"
+                  >BEAUTY &amp; WELLNESS / SHOPIFY</span
+                ><img
+                  src="assets/img/Holi%20Hybrid%20Beauty.jpg"
+                  alt="Holi Hybrid Beauty logo"
+                  loading="lazy"
+                /><span class="art-bottom"
+                  >Beauty meets a thoughtful experience.<span aria-hidden="true"
+                    >↗</span
+                  ></span
+                ></a
+              >
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>Holi Hybrid Beauty</h3>
+                  <span class="project-number">06</span>
+                </div>
+                <p>
+                  A Shopify storefront for health and beauty, with intuitive
+                  navigation and a considered product journey.
+                </p>
+                <div class="project-tags">
+                  <span>Shopify</span><span>E-commerce</span
+                  ><span>Gelu Digital Marketing</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-category="ecommerce">
+              <a
+                class="project-art art-fiji"
+                href="https://fijiharmony.com.au/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Fiji Harmony (opens in a new tab)"
+                ><span class="project-art-label">E-COMMERCE / WORDPRESS</span
+                ><img
+                  src="assets/img/Fiji-Harmony.webp"
+                  alt="Fiji Harmony logo"
+                  loading="lazy"
+                /><span class="art-bottom"
+                  >Bringing a brand's story online.<span aria-hidden="true"
+                    >↗</span
+                  ></span
+                ></a
+              >
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>Fiji Harmony</h3>
+                  <span class="project-number">07</span>
+                </div>
+                <p>
+                  A responsive WooCommerce website connecting local products,
+                  culture, and community.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>WooCommerce</span
+                  ><span>Shoptimizer</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-category="ecommerce">
+              <a
+                class="project-art art-waka"
+                href="https://wakapremium.com.au/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Waka Premium (opens in a new tab)"
+                ><span class="project-art-label">E-COMMERCE / WORDPRESS</span
+                ><img
+                  src="assets/img/Waka-premium.webp"
+                  alt="Waka Premium logo"
+                  loading="lazy"
+                /><span class="art-bottom"
+                  >A premium product. A polished presence.<span
+                    aria-hidden="true"
+                    >↗</span
+                  ></span
+                ></a
+              >
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>Waka Premium</h3>
+                  <span class="project-number">08</span>
+                </div>
+                <p>
+                  A refined storefront built with Shoptimizer and WooCommerce,
+                  designed for an effortless shopping journey.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>WooCommerce</span
+                  ><span>Shoptimizer</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-category="ecommerce">
+              <a
+                class="project-art art-instant"
+                href="https://instantkava.com.au/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Instant Kava (opens in a new tab)"
+                ><span class="project-art-label">E-COMMERCE / WORDPRESS</span
+                ><img
+                  src="assets/img/Instant-Kava.webp"
+                  alt="Instant Kava logo"
+                  loading="lazy"
+                /><span class="art-bottom"
+                  >Simple discovery. Seamless checkout.<span aria-hidden="true"
+                    >↗</span
+                  ></span
+                ></a
+              >
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>Instant Kava</h3>
+                  <span class="project-number">09</span>
+                </div>
+                <p>
+                  A focused online store with secure checkout, clear product
+                  information, and a responsive layout.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>WooCommerce</span
+                  ><span>E-commerce</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-category="ecommerce">
+              <a
+                class="project-art art-vanuatu"
+                href="https://vanuatunatural.com.au/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Vanuatu Natural (opens in a new tab)"
+                ><span class="project-art-label">E-COMMERCE / WORDPRESS</span
+                ><img
+                  src="assets/img/Vanuatu-natural.webp"
+                  alt="Vanuatu Natural logo"
+                  loading="lazy"
+                /><span class="art-bottom"
+                  >Rooted in nature. Ready for online.<span aria-hidden="true"
+                    >↗</span
+                  ></span
+                ></a
+              >
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>Vanuatu Natural</h3>
+                  <span class="project-number">10</span>
+                </div>
+                <p>
+                  A clean e-commerce experience that gives natural products room
+                  to shine on every screen.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>WooCommerce</span
+                  ><span>Responsive design</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-category="business">
+              <a
+                class="project-art art-aheti"
+                href="https://aheti.com.au"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Australian Health Education and Training Institute (opens in a new tab)"
+                ><span class="project-art-label">EDUCATION / WORDPRESS</span
+                ><img
+                  src="assets/img/aheti-logo1.png"
+                  alt="Australian Health Education and Training Institute logo"
+                  loading="lazy"
+                /><span class="art-bottom"
+                  >Making professional learning accessible.<span
+                    aria-hidden="true"
+                    >↗</span
+                  ></span
+                ></a
+              >
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>AHETI</h3>
+                  <span class="project-number">11</span>
+                </div>
+                <p>
+                  A learning platform supporting Australian nurses with online
+                  courses and professional development.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>Learning management</span
+                  ><span>Dane Marie Studio</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-category="business">
+              <a
+                class="project-art art-ministry"
+                href="https://sheilazoe.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Shiela Zoe Ministries (opens in a new tab)"
+                ><span class="project-art-label">COMMUNITY / WORDPRESS</span
+                ><img
+                  src="assets/img/shielazoe-logo.jpg"
+                  alt="Shiela Zoe Ministries logo"
+                  loading="lazy"
+                /><span class="art-bottom"
+                  >A digital home for a connected community.<span
+                    aria-hidden="true"
+                    >↗</span
+                  ></span
+                ></a
+              >
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>Shiela Zoe Ministries</h3>
+                  <span class="project-number">12</span>
+                </div>
+                <p>
+                  A ministry website bringing events, sermons, and community
+                  information together in one accessible place.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>Community</span
+                  ><span>Responsive design</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-category="business">
+              <a
+                class="project-art art-philtest"
+                href="https://1philtestengineeringconsultancy.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit 1PhilTest Engineering Consultancy (opens in a new tab)"
+                ><span class="project-art-label">ENGINEERING / WORDPRESS</span
+                ><img
+                  src="assets/img/logo-philtest.png"
+                  alt="1PhilTest Engineering Consultancy logo"
+                  loading="lazy"
+                /><span class="art-bottom"
+                  >Expertise, presented with clarity.<span aria-hidden="true"
+                    >↗</span
+                  ></span
+                ></a
+              >
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>1PhilTest Engineering</h3>
+                  <span class="project-number">13</span>
+                </div>
+                <p>
+                  A professional consultancy website showcasing engineering
+                  services, expertise, and completed projects.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>Business website</span
+                  ><span>Service showcase</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card" data-category="business">
+              <a
+                class="project-art art-philsafe"
+                href="https://1philsafe.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit 1PhilSafe (opens in a new tab)"
+                ><span class="project-art-label"
+                  >SAFETY &amp; TRAINING / WORDPRESS</span
+                ><img
+                  src="assets/img/logo-1philsafe.webp"
+                  alt="1PhilSafe logo"
+                  loading="lazy"
+                /><span class="art-bottom"
+                  >Clear information. Confident next steps.<span
+                    aria-hidden="true"
+                    >↗</span
+                  ></span
+                ></a
+              >
+              <div class="project-details">
+                <div class="project-title-row">
+                  <h3>1PhilSafe</h3>
+                  <span class="project-number">14</span>
+                </div>
+                <p>
+                  An accessible website for construction safety training,
+                  certifications, and occupational health services.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>Training</span
+                  ><span>Business website</span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="work-footer">
+            <span>Have something in mind? Let's make it happen.</span
+            ><a class="text-link" href="#interests"
+              >Start a conversation
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-external" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section
+        class="expertise-section section-anchor"
+        id="skills"
+        aria-labelledby="expertise-title"
+      >
+        <div class="container expertise-grid">
+          <div class="expertise-intro">
+            <p class="eyebrow">
+              <span class="section-index">02 /</span> WHAT I BRING TO THE TABLE
+            </p>
+            <h2 id="expertise-title">
+              Good design.<br />Clean builds.<br /><span>Made for you.</span>
+            </h2>
+            <p>
+              I pair a thoughtful eye for design with hands-on development to
+              create websites that work as well as they look.
+            </p>
+            <a
+              class="button button-green"
+              href="tel:+639213903864"
+              aria-label="Call +63 921 390 3864 to discuss your project"
+              >Let's talk about your project
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-external" /></svg
+            ></a>
+          </div>
+          <div class="expertise-list">
+            <article class="expertise-item">
+              <span class="service-icon"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#icon-layout" /></svg
+              ></span>
+              <div>
+                <h3>WordPress development</h3>
+                <p>
+                  A website that feels like your brand. Custom layouts, flexible
+                  content, and functionality built around your goals.
+                </p>
+                <div class="expertise-tags">
+                  <span>WordPress</span><span>Elementor</span
+                  ><span>HTML &amp; CSS</span>
+                </div>
+              </div>
+              <span class="service-number">01</span>
+            </article>
+            <article class="expertise-item">
+              <span class="service-icon"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#icon-bag" /></svg
+              ></span>
+              <div>
+                <h3>E-commerce experiences</h3>
+                <p>
+                  Intuitive storefronts that make it easy to browse, find the
+                  right product, and move confidently through checkout.
+                </p>
+                <div class="expertise-tags">
+                  <span>Shopify</span><span>WooCommerce</span>
+                </div>
+              </div>
+              <span class="service-number">02</span>
+            </article>
+            <article class="expertise-item">
+              <span class="service-icon"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#icon-code" /></svg
+              ></span>
+              <div>
+                <h3>Custom web development</h3>
+                <p>
+                  Purpose-built web experiences with PHP and MySQL, supported by
+                  responsive layouts and a considered user journey.
+                </p>
+                <div class="expertise-tags">
+                  <span>Responsive design</span><span>Bootstrap</span
+                  ><span>Photoshop</span>
+                </div>
+              </div>
+              <span class="service-number">03</span>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section
+        class="testimonials-section section-anchor"
+        id="clients"
+        aria-labelledby="testimonials-title"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">
+                <span class="section-index">03 /</span> CLIENT STORIES
+              </p>
+              <h2 id="testimonials-title">
+                Better together.<br /><span class="muted-heading"
+                  >Hear it from my clients.</span
+                >
+              </h2>
+            </div>
+            <p class="section-description">
+              The best part of the work is the people behind it. Here are a few
+              words from the clients I've collaborated with.
+            </p>
+          </div>
+          <div class="testimonial-grid">
+            <figure class="testimonial">
+              <div class="video-frame">
+                <iframe
+                  width="560"
+                  height="315"
+                  src="https://www.youtube-nocookie.com/embed/BH6Kk4w9Bpc"
+                  title="Client video testimonial 1 for Reynaldo Dalog"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <figcaption>
+                <span>IN THEIR OWN WORDS</span
+                ><a
+                  href="https://www.youtube.com/watch?v=BH6Kk4w9Bpc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Watch client testimonial 1 on YouTube (opens in a new tab)"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#icon-external" /></svg
+                ></a>
+              </figcaption>
+            </figure>
+            <figure class="testimonial">
+              <div class="video-frame">
+                <iframe
+                  width="560"
+                  height="315"
+                  src="https://www.youtube-nocookie.com/embed/1jTswohRAGc?start=1"
+                  title="Client video testimonial 2 for Reynaldo Dalog"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <figcaption>
+                <span>A SHARED CREATIVE JOURNEY</span
+                ><a
+                  href="https://www.youtube.com/watch?v=1jTswohRAGc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Watch client testimonial 2 on YouTube (opens in a new tab)"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#icon-external" /></svg
+                ></a>
+              </figcaption>
+            </figure>
+            <figure class="testimonial">
+              <div class="video-frame">
+                <iframe
+                  width="560"
+                  height="315"
+                  src="https://www.youtube-nocookie.com/embed/l7o9vbO4Zoc"
+                  title="Client video testimonial 3 for Reynaldo Dalog"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <figcaption>
+                <span>BUILT ON COLLABORATION</span
+                ><a
+                  href="https://www.youtube.com/watch?v=l7o9vbO4Zoc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Watch client testimonial 3 on YouTube (opens in a new tab)"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#icon-external" /></svg
+                ></a>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section
+        class="contact-section section-anchor"
+        id="interests"
+        aria-labelledby="contact-title"
+      >
+        <div class="container">
+          <div class="contact-panel">
+            <div class="contact-copy">
+              <p class="eyebrow">
+                <span class="status-dot"></span> LET'S MAKE SOMETHING THAT
+                MATTERS
+              </p>
+              <h2 id="contact-title">
+                Your next big thing<br />starts with a <span>hello.</span>
+              </h2>
+              <p>
+                A new website, a fresh storefront, or an idea you want to
+                explore. I'd love to hear what you're working on.
+              </p>
+              <div class="contact-actions">
+                <a
+                  class="button button-green"
+                  href="https://calendly.com/reynaldodalog/30min"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#icon-calendar" />
+                  </svg>
+                  Book a discovery call
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-external" /></svg></a
+                ><span>A 30-minute conversation about your goals.</span>
+              </div>
+              <a class="contact-phone" href="tel:+639213903864"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#icon-phone" /></svg
+                ><span
+                  ><small>LET'S TALK</small
+                  ><strong>+63 921 390 3864</strong></span
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#icon-external" /></svg
+              ></a>
+              <a class="contact-email" href="mailto:va.reynaldodalog@gmail.com"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#icon-mail" />
+                </svg>
+                va.reynaldodalog@gmail.com</a
+              >
+            </div>
+            <div class="contact-decoration" aria-hidden="true">
+              <svg viewBox="0 0 200 200">
+                <path
+                  d="M100 15v170M15 100h170M40 40l120 120M40 160 160 40"
+                /></svg
+              ><span>Great things<br />start here.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand" href="#page-top" aria-label="RDigital home"
+          ><span class="brand-wordmark"
+            ><span>R</span>Digital<span>.</span></span
+          ></a
+        >
+        <p>Thoughtful websites. Meaningful connections.</p>
+        <div class="footer-socials">
+          <a
+            href="https://www.linkedin.com/in/reynaldodalog/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn <span class="sr-only">(opens in a new tab)</span
+            ><svg class="icon" aria-hidden="true">
+              <use href="#icon-external" /></svg></a
+          ><a
+            href="https://www.facebook.com/reynaldodalog"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Facebook <span class="sr-only">(opens in a new tab)</span
+            ><svg class="icon" aria-hidden="true">
+              <use href="#icon-external" /></svg></a
+          ><a
+            href="https://wa.me/639213903864"
+            target="_blank"
+            rel="noopener noreferrer"
+            >WhatsApp <span class="sr-only">(opens in a new tab)</span
+            ><svg class="icon" aria-hidden="true">
+              <use href="#icon-external" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>
+          © <span id="copyright-year">2026</span> RDigital. Reynaldo R. Dalog.
+        </p>
+        <a href="#page-top"
+          >Back to top
+          <svg class="icon" aria-hidden="true">
+            <use href="#icon-external" /></svg
+        ></a>
+      </div>
+    </footer>
   </body>
 </html>
